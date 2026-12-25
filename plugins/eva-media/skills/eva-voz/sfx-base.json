@@ -1,0 +1,21 @@
+{
+  "model_id": "eleven_text_to_sound_v3",
+  "nota": "Librería de efectos para video. Estética: producto SaaS limpio, cálido y preciso; nada caricaturesco, nada de ciencia ficción. Se genera una vez y se copia a cada proyecto.",
+  "sfx": [
+    {"id": "click",       "dur": 0.8, "influence": 0.7, "volume": 0.5,  "uso": "clic del cursor sobre un botón",              "prompt": "Single crisp modern UI mouse click, soft and clean, short tactile tap, no reverb, minimal SaaS app interface sound"},
+    {"id": "tap",         "dur": 0.8, "influence": 0.7, "volume": 0.45, "uso": "toque suave: seleccionar opción, toggle",      "prompt": "Very soft gentle UI tap, subtle rounded pluck, minimal clean interface feedback sound, short"},
+    {"id": "pop",         "dur": 0.8, "influence": 0.7, "volume": 0.45, "uso": "aparece una tarjeta, píldora o burbuja",       "prompt": "Short bright bubbly pop, clean modern UI element appearing, playful but subtle, soft rounded attack, no reverb tail"},
+    {"id": "whoosh",      "dur": 0.8, "influence": 0.6, "volume": 0.35, "uso": "transición, entra o sale un bloque grande",     "prompt": "Quick airy swoosh transition, smooth modern motion graphics whoosh, soft and clean, short"},
+    {"id": "whoosh-in",   "dur": 1.2, "influence": 0.6, "volume": 0.35, "uso": "reveal de escena, cambio de fondo",            "prompt": "Rising airy swoosh reveal, smooth modern motion graphics transition building up and resolving, clean, subtle sparkle at the end"},
+    {"id": "ding",        "dur": 1.0, "influence": 0.7, "volume": 0.4,  "uso": "éxito, confirmación, check verde",              "prompt": "Pleasant bright success chime, two quick ascending soft bell notes, clean modern app confirmation sound"},
+    {"id": "notif",       "dur": 0.8, "influence": 0.7, "volume": 0.4,  "uso": "llega un mensaje o una burbuja de chat",       "prompt": "Soft modern chat message notification blip, gentle warm two-tone, clean smartphone app sound, short"},
+    {"id": "ring",        "dur": 4.0, "influence": 0.65, "volume": 0.35, "uso": "llamada entrante (timbre genérico, 2 ciclos)", "prompt": "Original modern smartphone incoming call ringtone, warm soft marimba melodic pattern repeated twice with a short pause, clean and friendly, generic, not a famous ringtone"},
+    {"id": "ring-short",  "dur": 1.8, "influence": 0.65, "volume": 0.35, "uso": "timbre corto (un ciclo)",                     "prompt": "Original modern smartphone incoming call ringtone, warm soft marimba melodic pattern played once, clean and friendly, generic"},
+    {"id": "hangup",      "dur": 0.8, "influence": 0.7, "volume": 0.4,  "uso": "se corta / se cuelga la llamada",              "prompt": "Soft modern phone call end tone, short gentle descending two-note blip, clean app sound"},
+    {"id": "typing",      "dur": 1.5, "influence": 0.6, "volume": 0.3,  "uso": "texto tecleado (recortar a la duración)",      "prompt": "Light fast typing on a modern laptop keyboard, soft clicky keys, close and clean, steady rhythm"},
+    {"id": "counter",     "dur": 1.0, "influence": 0.6, "volume": 0.35, "uso": "contador que sube (count-up)",                 "prompt": "Fast soft digital ticking counter rolling up, small clean clicks accelerating then stopping, modern UI number count up"},
+    {"id": "riser",       "dur": 2.0, "influence": 0.55, "volume": 0.3, "uso": "tensión antes del logo o de un reveal",        "prompt": "Short smooth cinematic riser, airy synth swell building tension, clean modern, ends abruptly ready for a hit"},
+    {"id": "logo-hit",    "dur": 1.6, "influence": 0.6, "volume": 0.45, "uso": "aparición del logo al cierre",            "prompt": "Clean modern logo reveal hit, soft punchy impact with a bright shimmering sparkle tail, premium tech brand sting, short"},
+    {"id": "voice-wave",  "dur": 2.0, "influence": 0.5, "volume": 0.2,  "uso": "cama sutil bajo una onda de voz / IA hablando", "prompt": "Subtle soft digital shimmer texture, gentle modern AI processing sound, very quiet airy pulsing, clean"}
+  ]
+}

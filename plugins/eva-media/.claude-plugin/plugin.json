@@ -1,0 +1,7 @@
+{
+  "name": "eva-media",
+  "description": "Imágenes con GPT Image, voz y sonido con ElevenLabs, y lectura y transcripción de video en local, con tu propia marca",
+  "author": { "name": "EVA-Organization" },
+  "repository": "https://github.com/EVA-Organization/eva-claude-plugins",
+  "license": "MIT"
+}

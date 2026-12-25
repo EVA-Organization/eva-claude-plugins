@@ -1,0 +1,14 @@
+{
+  "nombre": "Mi marca",
+  "imagen": {
+    "base": "Clean, modern, premium marketing visual. Confident teal (#0F766E) and a small touch of coral (#FB7185) as accents. Soft studio lighting, simple uncluttered composition with one clear focal subject. ",
+    "fondo": "Bright airy light-neutral background, generous negative space. ",
+    "estilos": {}
+  },
+  "voz": {
+    "voice": { "name": "", "voice_id": "" },
+    "model_id": "eleven_v4",
+    "language_code": "es",
+    "voice_settings": { "stability": 0.35, "similarity_boost": 0.8, "speed": 1.0 }
+  }
+}

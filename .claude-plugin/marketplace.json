@@ -1,0 +1,13 @@
+{
+  "name": "eva-public",
+  "description": "Plugins públicos de Claude Code de EVA",
+  "owner": { "name": "EVA-Organization" },
+  "plugins": [
+    {
+      "name": "eva-media",
+      "source": "./plugins/eva-media",
+      "description": "Imágenes con GPT Image, voz y sonido con ElevenLabs, y lectura y transcripción de video en local, con tu propia marca",
+      "category": "design"
+    }
+  ]
+}

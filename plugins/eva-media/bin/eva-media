@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# eva-media — entrada única a las skills del plugin, para usarlas desde otras skills y plugins.
+# `imagen` y `voz` toman la clave del entorno; si no está, del llavero con agent-secrets.
+set -euo pipefail
+self="${BASH_SOURCE[0]}"
+while [ -L "$self" ]; do
+  link="$(readlink "$self")"
+  case "$link" in /*) self="$link" ;; *) self="$(dirname "$self")/$link" ;; esac
+done
+ROOT="$(cd "$(dirname "$self")/.." && pwd)"
+cmd="${1:-}"; shift || true
+case "$cmd" in
+  imagen)      exec "$ROOT/skills/eva-imagen/run.sh" "$@" ;;
+  voz)         exec "$ROOT/skills/eva-voz/run.sh" "$@" ;;
+  video)       exec "$ROOT/skills/eva-video/run.sh" "$@" ;;
+  transcribir) exec "$ROOT/skills/eva-transcripcion/run.sh" "$@" ;;
+  marca)       exec python3 -I "$ROOT/skills/setup/marca.py" "$@" ;;
+  *) echo "uso: eva-media imagen|voz|video|transcribir|marca …" >&2; exit 2 ;;
+esac
